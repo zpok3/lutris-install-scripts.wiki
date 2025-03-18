@@ -65,3 +65,7 @@ mkdir ~/Downloads/Modding/FO3\ Mods
 2. Use this option in Lutris to run them:
 
 ![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.png)
+
+3. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
+
+![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/Screenshot_20250313_081801.png)
