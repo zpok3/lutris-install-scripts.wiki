@@ -1,0 +1,67 @@
+# Requirements
+- [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)
+- Use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
+
+- [An English copy of Fallout 3 from GOG](https://www.gog.com/en/game/fallout_3_game_of_the_year_edition)
+  - Sign in to GOG in Lutris to allow it to download the installer files.
+
+- [Mod Organizer 2 - Moddinglinked Edition](https://www.nexusmods.com/site/mods/874)
+  - Archive from **Miscellaneous Files**
+
+- [FOSE](https://www.nexusmods.com/fallout3/mods/8606)
+
+- [Fallout Anniversary Patcher](https://www.nexusmods.com/fallout3/mods/24913)
+
+# Installation
+1. Click the Add Game (+) button at the top left of Lutris.
+
+2. Select `Install from a local install script`, on the next page select the script `fallout-3-game-of-the-year-ed-mo2-gog.yaml`, then click `Install > Install`
+
+3. If you want you can change installation directory. Afterwards click `Continue`.
+
+4. Now you must select the MO2 Moddinglinked Edition, FOSE, and Anniversary Patcher archives. Once you're done with that, click `Install` to begin.
+
+5. When the Fallout 3 installer starts up, select `English > OK`, then check the box to agree to the EULA you definitely read, then click `Install`.
+
+6. If you haven't already, find the "any" key on your keyboard for when we get to the Anniversary Patcher. When the installation completes, click `Exit` to close the installer and continue.
+
+7. Press the "any" key when prompted after the Anniversary Patcher finishes.
+
+# Post Installation
+## Configuring MO2
+1. Open the terminal and enter this command:
+```
+mkdir ~/Downloads/Modding/FO3\ Mods
+```
+
+2. In Lutris, double click on Fallout 3: Game of the Year Edition to start MO2.
+
+3. Select **Create a portable instance**, click **Next**.
+
+4. Select **Fallout 3**, click **Next**.
+
+5. Select **Game of the Year**, click **Next**.
+
+6. When asked about profile settings, **enable all options** and click **Next**.
+
+7. Check the **Show advanced options** box and set the downloads path to the folder we created earlier (should be `Z:\home\YOURUSERNAME\Downloads\Modding\FO3 Mods`).
+
+> [!note]
+> We do this because I can't be bothered to walk you through setting up NXM links. Use the manual download button, save files to `~/Downloads/Modding/FO3 Mods` and right click > Query Info before installing mods to get the same version info you would get from using the mod manager download button.
+
+8. Click **Connect to Nexus**.
+
+9. On the last page, select **Finish**.
+
+10. If you see a pop-up called **Show tutorial?**, select **No**.
+
+11. If you see a pop-up called **Register?**, select **Yes**.
+
+12. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag.**
+
+## BSA Decompressor and Unofficial Fallout 3 ESM Patcher
+1. Download [FO3 BSA Decompressor](https://www.nexusmods.com/fallout3/mods/25720) and [Unofficial Fallout 3 ESM Patcher](https://www.nexusmods.com/fallout3/mods/25717) and extract them somewhere.
+
+2. Use this option in Lutris to run them:
+
+![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.png)
