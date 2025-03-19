@@ -1,6 +1,6 @@
 # Requirements
 - [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)
-- Use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
+  - Use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
 
 - [An English copy of Fallout 3 from GOG](https://www.gog.com/en/game/fallout_3_game_of_the_year_edition)
   - Sign in to GOG in Lutris to allow it to download the installer files.
@@ -49,6 +49,8 @@ mkdir ~/Downloads/Modding/FO3\ Mods
 > [!note]
 > We do this because I can't be bothered to walk you through setting up NXM links. Use the manual download button, save files to `~/Downloads/Modding/FO3 Mods` and right click > Query Info before installing mods to get the same version info you would get from using the mod manager download button.
 
+![screenshot of the mo2 downloads pane context menu](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/query-info-example.webp)
+
 8. Click **Connect to Nexus**.
 
 9. On the last page, select **Finish**.
@@ -64,8 +66,18 @@ mkdir ~/Downloads/Modding/FO3\ Mods
 
 2. Use this option in Lutris to run them:
 
-![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.png)
+![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.webp)
 
-3. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
+3. For the Unofficial Fallout 3 ESM Patcher, right click on the game in Lutris, click `Browse files`, open the terminal (press Alt+Shift+F4) in the prefix folder and run this command to create the folder we will output the patched ESMs to:
+```
+mkdir drive_c/Modding/Waters\ of\ Life/mods/Fixed\ ESMs
+```
 
-![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/Screenshot_20250313_081801.png)
+4. Set the Patched Files path to:
+```
+C:\Modding\Waters of Life\mods\Fixed ESMs
+```
+
+5. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
+
+![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/blank-page.webp)
