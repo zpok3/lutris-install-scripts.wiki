@@ -109,7 +109,7 @@ flatpak override --user --filesystem="~/Downloads/Modding/FO3 Mods" net.lutris.L
 <details>
 <summary>KDE Plasma</summary>
 
-If your distro uses KDE Plasma and has Flatpak configured out of the box, there's a good chance these instructions will work for you.
+If your distro uses KDE Plasma and has the `flatpak-kcm` package installed, these instructions will work for you.
 
 1. In System Settings, go to `Security & Privacy > Application Permissions > Flatpak Permissions`.
 
