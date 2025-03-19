@@ -81,3 +81,14 @@ C:\Modding\Waters of Life\mods\Fixed ESMs
 5. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
 
 ![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/blank-page.webp)
+
+# Lutris Configuration
+You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
+
+![screenshot highlighting the global wine options location](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/wine-runner-config.webp)
+
+Then set Wine version to GE-Proton (Latest):
+
+![image showing default wine version in lutris set to ge-proton (latest)](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/ge-proton.webp)
+
+Alternatively, you can just set the game to use GE-Proton if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game > Configure > Runner options.
