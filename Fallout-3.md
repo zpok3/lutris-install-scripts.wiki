@@ -15,7 +15,7 @@
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
-2. Select `Install from a local install script`, on the next page select the script `fallout-3-game-of-the-year-ed-mo2-gog.yaml`, then click `Install > Install`
+2. Select **Install from a local install script**, on the next page select the script `fallout-3-game-of-the-year-ed-mo2-gog.yaml`, then click `Install > Install`
 
 3. If you want you can change installation directory. Afterwards click `Continue`.
 
