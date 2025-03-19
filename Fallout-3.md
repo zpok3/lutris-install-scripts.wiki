@@ -5,7 +5,7 @@
 - [An English copy of Fallout 3 from GOG](https://www.gog.com/en/game/fallout_3_game_of_the_year_edition)
   - Sign in to GOG in Lutris to allow it to download the installer files.
 
-- [Mod Organizer 2 - Moddinglinked Edition](https://www.nexusmods.com/site/mods/874)
+- [Mod Organizer 2 - ModdingLinked Edition](https://www.nexusmods.com/site/mods/874)
   - Archive from **Miscellaneous Files**
 
 - [FOSE](https://www.nexusmods.com/fallout3/mods/8606)
@@ -19,7 +19,7 @@
 
 3. If you want you can change installation directory. Afterwards click `Continue`.
 
-4. Now you must select the MO2 Moddinglinked Edition, FOSE, and Anniversary Patcher archives. Once you're done with that, click `Install` to begin.
+4. Now you must select the MO2 ModdingLinked Edition, FOSE, and Anniversary Patcher archives. Once you're done with that, click `Install` to begin.
 
 5. When the Fallout 3 installer starts up, select `English > OK`, then check the box to agree to the EULA you definitely read, then click `Install`.
 
