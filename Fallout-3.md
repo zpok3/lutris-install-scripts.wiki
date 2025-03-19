@@ -100,7 +100,7 @@ Alternatively, you can just set the game to use GE-Proton if you want to be able
 <details>
 <summary>Terminal</summary>
 
-Enter this command into the terminal:
+Enter this command into the terminal (adjust the filesystem path as needed):
 ```bash
 flatpak override --user --filesystem="~/Downloads/Modding/FO3 Mods" net.lutris.Lutris
 ```
