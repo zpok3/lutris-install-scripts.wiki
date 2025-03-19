@@ -66,11 +66,16 @@ mkdir ~/Downloads/Modding/FNV\ Mods
 
 ![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.webp)
 
-3. For Ultimate Edition ESM Fixes, set the **ESM Fixes** path to:
+3. For Ultimate Edition ESM Fixes, right click on the game in Lutris, click `Browse files`, open the terminal (press Alt+Shift+F4) in the prefix folder and run this command to create the folder we will output the patched ESMs to:
+```
+mkdir drive_c/Modding/Viva\ New\ Vegas/mods/Fixed\ ESMs
+```
+
+4. Set the **ESM Fixes** path to:
 ```
 C:\Modding\Viva New Vegas\mods\Fixed ESMs
 ```
 
-4. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
+5. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
 
 ![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/blank-page.webp)
