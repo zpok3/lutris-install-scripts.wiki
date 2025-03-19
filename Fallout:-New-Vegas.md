@@ -10,7 +10,7 @@
 
 - [xNVSE](https://www.nexusmods.com/newvegas/mods/67883)
 
-- [FNV4GB for Linux](https://www.nexusmods.com/newvegas/mods/62552?tab=files&file_id=1000079136)
+- [FNV 4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552?tab=files&file_id=1000079136) (direct link to Linux version of the patcher)
 
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
