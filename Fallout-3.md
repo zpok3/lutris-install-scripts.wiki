@@ -33,6 +33,8 @@
 ```
 mkdir ~/Downloads/Modding/FO3\ Mods
 ```
+> [!important]
+If you use the Lutris Flatpak you will need to follow [these](#Flatpak-permissions) steps to give Lutris read/write permissions for the folder we just created.
 
 2. In Lutris, double click on Fallout 3: Game of the Year Edition to start MO2.
 
@@ -92,3 +94,49 @@ Then set Wine version to GE-Proton (Latest):
 ![image showing default wine version in lutris set to ge-proton (latest)](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/ge-proton.webp)
 
 Alternatively, you can just set the game to use GE-Proton if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game > Configure > Runner options.
+
+# Flatpak permissions
+
+<details>
+<summary>Terminal</summary>
+
+Enter this command into the terminal:
+```
+flatpak override --user --filesystem="~/Downloads/Modding/FO3 Mods" net.lutris.Lutris
+```
+</details>
+
+<details>
+<summary>KDE Plasma</summary>
+
+If your distro uses KDE Plasma and has Flatpak configured out of the box, there's a good chance these instructions will work for you.
+
+1. In System Settings, go to `Security & Privacy > Application Permissions > Flatpak Permissions`.
+
+2. Select Lutris, and click `+ Add New...` next to Filesystem Access.
+
+3. Add the directory you need, set it to `read/write`. It might look something like this:
+```
+~/Downloads/Modding/FO3 Mods
+```
+
+4. Click Apply.
+</details>
+
+<details>
+<summary>Flatseal</summary>
+
+If you don't use KDE Plasma/don't see any option to change Flatpak permissions in your settings app, follow these steps.
+
+1. Install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) Flatpak.
+
+2. Launch Flatseal, select Lutris, and scroll down to Filesystem, on `Other files` click the `+` button to add a new directory.
+
+3. Add the directory you need. It might look something like this:
+```
+~/Downloads/Modding/FO3 Mods
+```
+</details>
+
+# Finish
+You can now follow the Waters of Life manual install guide here: (coming soon!)
