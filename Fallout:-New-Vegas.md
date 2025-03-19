@@ -1,0 +1,76 @@
+# Requirements
+- [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)
+  - You can use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
+
+- [An English copy of Fallout: New Vegas from GOG](https://www.gog.com/en/game/fallout_new_vegas_ultimate_edition)
+  - Sign in to GOG in Lutris to allow it to download the installer files.
+
+- [Mod Organizer 2 - Moddinglinked Edition](https://www.nexusmods.com/site/mods/874)
+  - Archive from **Miscellaneous Files**
+
+- [xNVSE](https://www.nexusmods.com/newvegas/mods/67883)
+
+- [FNV4GB for Linux](https://www.nexusmods.com/newvegas/mods/62552?tab=files&file_id=1000079136)
+
+# Installation
+1. Click the Add Game (+) button at the top left of Lutris.
+
+2. Select **Install from a local install script**, on the next page select the script `fallout-new-vegas-ultimate-ed-mo2-gog.yaml`, then click `Install > Install`
+
+3. If you want you can change installation directory. Afterwards click `Continue`.
+
+4. Now you must select the MO2 Moddinglinked Edition, xNVSE, and FNV 4GB Patcher archives. Once you're done with that, click `Install` to begin.
+
+5. When the Fallout: New Vegas installer starts up, select `English > OK`, then check the box to agree to the EULA you definitely read, then click `Install`.
+
+# Post Installation
+## Configuring MO2
+1. Open the terminal and enter this command:
+```
+mkdir ~/Downloads/Modding/FNV\ Mods
+```
+
+2. In Lutris, double click on Fallout: New Vegas Ultimate Edition to start MO2.
+
+3. Select **Create a portable instance**, click **Next**.
+
+4. Select **New Vegas**, click **Next**.
+
+5. Select **GOG**, click **Next**.
+
+6. When asked about profile settings, **enable all options** and click **Next**.
+
+7. Check the **Show advanced options** box and set the downloads path to the folder we created earlier (should be `Z:\home\YOURUSERNAME\Downloads\Modding\FNV Mods`).
+
+> [!note]
+> We do this because I can't be bothered to walk you through setting up NXM links. Use the manual download button, save files to `~/Downloads/Modding/FNV Mods` and right click > Query Info before installing mods to get the same version info you would get from using the mod manager download button.
+
+![screenshot showing the mo2 downloads pane context menu](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/query-info-example.webp)
+
+8. Click **Connect to Nexus**.
+
+9. On the last page, select **Finish**.
+
+10. If you see a pop-up called **Show tutorial?**, select **No**.
+
+11. If you see a pop-up called **Register?**, select **Yes**.
+
+12. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag.**
+
+13. If you see a pop-up called **FalloutNV_lang.esp was found**, select **Yes**.
+
+## BSA Decompressor and Ultimate Edition ESM Fixes
+1. Download [FNV BSA Decompressor](https://www.nexusmods.com/newvegas/mods/65854) and [Ultimate Edition ESM Fixes](https://www.nexusmods.com/newvegas/mods/77170) and extract them somewhere.
+
+2. Use this option in Lutris to run them:
+
+![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.webp)
+
+3. For Ultimate Edition ESM Fixes, set the **ESM Fixes** path to:
+```
+C:\Modding\Viva New Vegas\mods\Fixed ESMs
+```
+
+4. When they finish doing their thing, you will probably see a blank window similar to this image. The exit button should be in the top right.
+
+![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/blank-page.webp)
