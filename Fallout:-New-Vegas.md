@@ -82,6 +82,8 @@ C:\Modding\Viva New Vegas\mods\Fixed ESMs
 
 ![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/blank-page.webp)
 
+6. Start MO2 and enable the mod `Fixed ESMs` by ticking its checkbox.
+
 # Lutris Configuration
 You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
 
