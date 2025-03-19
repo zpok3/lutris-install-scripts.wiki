@@ -98,8 +98,8 @@ Alternatively, you can just set the game to use GE-Proton if you want to be able
 <details>
 <summary>Terminal</summary>
 
-Enter this command into the terminal:
-```
+Enter this command into the terminal (adjust the filesystem directory as needed):
+```bash
 flatpak override --user --filesystem="~/Downloads/Modding/FNV Mods" net.lutris.Lutris
 ```
 </details>
