@@ -30,7 +30,7 @@
 # Post Installation
 ## Configuring MO2
 1. Open the terminal and enter this command:
-```
+```bash
 mkdir ~/Downloads/Modding/FO3\ Mods
 ```
 > [!important]
@@ -101,7 +101,7 @@ Alternatively, you can just set the game to use GE-Proton if you want to be able
 <summary>Terminal</summary>
 
 Enter this command into the terminal:
-```
+```bash
 flatpak override --user --filesystem="~/Downloads/Modding/FO3 Mods" net.lutris.Lutris
 ```
 </details>
