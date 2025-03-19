@@ -5,7 +5,7 @@
 - [An English copy of Fallout: New Vegas from GOG](https://www.gog.com/en/game/fallout_new_vegas_ultimate_edition)
   - Sign in to GOG in Lutris to allow it to download the installer files.
 
-- [Mod Organizer 2 - Moddinglinked Edition](https://www.nexusmods.com/site/mods/874)
+- [Mod Organizer 2 - ModdingLinked Edition](https://www.nexusmods.com/site/mods/874)
   - Archive from **Miscellaneous Files**
 
 - [xNVSE](https://www.nexusmods.com/newvegas/mods/67883)
@@ -19,7 +19,7 @@
 
 3. If you want you can change installation directory. Afterwards click `Continue`.
 
-4. Now you must select the MO2 Moddinglinked Edition, xNVSE, and FNV 4GB Patcher archives. Once you're done with that, click `Install` to begin.
+4. Now you must select the MO2 ModdingLinked Edition, xNVSE, and FNV 4GB Patcher archives. Once you're done with that, click `Install` to begin.
 
 5. When the Fallout: New Vegas installer starts up, select `English > OK`, then check the box to agree to the EULA you definitely read, then click `Install`.
 
