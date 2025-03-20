@@ -12,6 +12,9 @@
 
 - [Fallout Anniversary Patcher](https://www.nexusmods.com/fallout3/mods/24913)
 
+> [!tip]
+If you use Flatpak Lutris, you should save the downloaded archives to `~/Downloads/Modding` and follow [these](#Flatpak-Permissions) steps to give Lutris read/write access to the folder.
+
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
