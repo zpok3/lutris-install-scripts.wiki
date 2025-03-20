@@ -12,6 +12,9 @@
 
 - [FNV 4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552?tab=files&file_id=1000079136) (direct link to Linux version of the patcher)
 
+> [!tip]
+If you use Flatpak Lutris, you should save the downloaded archives to `~/Downloads/Modding` and follow [these](#Flatpak-Permissions) steps to give Lutris read/write access to the folder.
+
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
@@ -102,7 +105,7 @@ Alternatively, you can just set the game to use GE-Proton if you want to be able
 
 Enter this command into the terminal (adjust the filesystem directory as needed):
 ```bash
-flatpak override --user --filesystem="~/Downloads/Modding/FNV Mods" net.lutris.Lutris
+flatpak override --user --filesystem="~/Downloads/Modding" net.lutris.Lutris
 ```
 </details>
 
@@ -116,7 +119,7 @@ If your distro uses KDE Plasma and has the `flatpak-kcm` package installed, thes
 
 3. Add the directory you need, set it to `read/write`. It might look something like this:
 ```
-~/Downloads/Modding/FNV Mods
+~/Downloads/Modding
 ```
 
 4. Click Apply.
@@ -133,7 +136,7 @@ If you don't use KDE Plasma/don't see any option to change Flatpak permissions i
 
 3. Add the directory you need. It might look something like this:
 ```
-~/Downloads/Modding/FNV Mods
+~/Downloads/Modding
 ```
 </details>
 
