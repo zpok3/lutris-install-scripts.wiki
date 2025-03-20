@@ -12,6 +12,8 @@
 
 - [Fallout Anniversary Patcher](https://www.nexusmods.com/fallout3/mods/24913)
 
+- [Ogg Vorbis Libraries](https://www.nexusmods.com/newvegas/mods/61265)
+
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
@@ -19,7 +21,7 @@
 
 3. If you want you can change installation directory. Afterwards click `Continue`.
 
-4. Now you must select the MO2 ModdingLinked Edition, FOSE, and Anniversary Patcher archives. Once you're done with that, click `Install` to begin.
+4. Now you must select the MO2 ModdingLinked Edition, FOSE, Anniversary Patcher, and Ogg Vorbis Library archives. Once you're done with that, click `Install` to begin.
 
 5. When the Fallout 3 installer starts up, select `English > OK`, then check the box to agree to the EULA you definitely read, then click `Install`.
 
