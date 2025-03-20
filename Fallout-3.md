@@ -1,5 +1,6 @@
 # Requirements
 - [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)
+  - We use this instead of Wine because it handles most dependency issues.
   - Use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
 
 - [An English copy of Fallout 3 from GOG](https://www.gog.com/en/game/fallout_3_game_of_the_year_edition)
@@ -36,32 +37,32 @@
 mkdir ~/Downloads/Modding/FO3\ Mods
 ```
 
-2. In Lutris, double click on Fallout 3: Game of the Year Edition to start MO2.
+2. In Lutris, double click on `Fallout 3: Game of the Year Edition` to start MO2.
 
-3. Select **Create a portable instance**, click **Next**.
+3. Select `Create a portable instance`, click `Next`.
 
-4. Select **Fallout 3**, click **Next**.
+4. Select `Fallout 3`, click `Next`.
 
-5. Select **Game of the Year**, click **Next**.
+5. Select `Game of the Year`, click `Next`.
 
-6. When asked about profile settings, **enable all options** and click **Next**.
+6. When asked about profile settings, **enable all options** and click `Next`.
 
-7. Check the **Show advanced options** box and set the downloads path to the folder we created earlier (should be `Z:\home\YOURUSERNAME\Downloads\Modding\FO3 Mods`).
+7. Check the `Show advanced options` box and set the downloads path to the folder we created earlier (should be `Z:\home\YOURUSERNAME\Downloads\Modding\FO3 Mods`).
 
 > [!note]
 > We do this because I can't be bothered to walk you through setting up NXM links. Use the manual download button, save files to `~/Downloads/Modding/FO3 Mods` and right click > Query Info before installing mods to get the same version info you would get from using the mod manager download button.
 
 ![screenshot of the mo2 downloads pane context menu](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/query-info-example.webp)
 
-8. Click **Connect to Nexus**.
+8. Click `Connect to Nexus`.
 
-9. On the last page, select **Finish**.
+9. On the last page, select `Finish`.
 
-10. If you see a pop-up called **Show tutorial?**, select **No**.
+10. If you see a pop-up called `Show tutorial?`, select `No`.
 
-11. If you see a pop-up called **Register?**, select **Yes**.
+11. If you see a pop-up called `Register?`, select `Yes`.
 
-12. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag.**
+12. If you see a pop-up called `INI file is read-only`, select `Remember my choice` from the drop-down at the bottom then click `Clear the read-only flag`.
 
 ## BSA Decompressor and Unofficial Fallout 3 ESM Patcher
 1. Download [FO3 BSA Decompressor](https://www.nexusmods.com/fallout3/mods/25720) and [Unofficial Fallout 3 ESM Patcher](https://www.nexusmods.com/fallout3/mods/25717) and extract them to `~/Downloads/Modding`.
@@ -70,12 +71,12 @@ mkdir ~/Downloads/Modding/FO3\ Mods
 
 ![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.webp)
 
-3. For the Unofficial Fallout 3 ESM Patcher, right click on the game in Lutris, click `Browse files`, open the terminal (press Alt+Shift+F4) in the prefix folder and run this command to create the folder we will output the patched ESMs to:
+3. For the Unofficial Fallout 3 ESM Patcher, right click on the game in Lutris, click `Browse files`, open the terminal in the prefix folder (press Alt+Shift+F4) and run this command to create the folder we will output the patched ESMs to:
 ```
 mkdir drive_c/Modding/Waters\ of\ Life/mods/Fixed\ ESMs
 ```
 
-4. Set the Patched Files path to:
+4. Set the `Patched Files` path to:
 ```
 C:\Modding\Waters of Life\mods\Fixed ESMs
 ```
@@ -86,16 +87,28 @@ C:\Modding\Waters of Life\mods\Fixed ESMs
 
 6. Start MO2 and enable the mod `Fixed ESMs` by ticking its checkbox.
 
+# Performance Guide
+Most of the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is information for Windows. However, the part about capping your FPS is relevant due to physics issues. I'm pretty sure [MangoHUD](https://github.com/flightlessmango/MangoHud) with the setting `fps_limit_method=early` is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
+> Choose `late` (default) for the lowest latency or `early` for the smoothest frametimes
 # Lutris Configuration
 You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
 
 ![screenshot highlighting the global wine options location](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/wine-runner-config.webp)
 
-Then set Wine version to GE-Proton (Latest):
+Then set Wine version to `GE-Proton (Latest)`:
 
 ![image showing default wine version in lutris set to ge-proton (latest)](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/ge-proton.webp)
 
-Alternatively, you can just set the game to use GE-Proton if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game > Configure > Runner options.
+Alternatively, you can set the game to use `GE-Proton (Latest)` if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game, `Configure > Runner options`.
+
+If you really want to use Wine for some reason, use Winetricks to add `lavfilters` to the prefix and use Soda or Caffe from [here](https://github.com/bottlesdevs/wine/releases). Extract the contents of the downloaded archive to:
+```
+~/.local/share/lutris/runners/wine
+```
+Or if you use Flatpak:
+```
+~/.var/app/net.lutris.Lutris/data/lutris/runners/wine
+```
 
 # Finish
 You can now follow the Waters of Life manual install guide here: (coming soon!)
