@@ -95,48 +95,5 @@ Then set Wine version to GE-Proton (Latest):
 
 Alternatively, you can just set the game to use GE-Proton if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game > Configure > Runner options.
 
-# Flatpak permissions
-
-<details>
-<summary>Terminal</summary>
-
-Enter this command into the terminal (adjust the filesystem path as needed):
-```bash
-flatpak override --user --filesystem="~/Downloads/Modding" net.lutris.Lutris
-```
-</details>
-
-<details>
-<summary>KDE Plasma</summary>
-
-If your distro uses KDE Plasma and has the `flatpak-kcm` package installed, these instructions will work for you.
-
-1. In System Settings, go to `Security & Privacy > Application Permissions > Flatpak Permissions`.
-
-2. Select Lutris, and click `+ Add New...` next to Filesystem Access.
-
-3. Add the directory you need, set it to `read/write`. It might look something like this:
-```
-~/Downloads/Modding
-```
-
-4. Click Apply.
-</details>
-
-<details>
-<summary>Flatseal</summary>
-
-If you don't use KDE Plasma/don't see any option to change Flatpak permissions in your settings app, follow these steps.
-
-1. Install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) Flatpak.
-
-2. Launch Flatseal, select Lutris, and scroll down to Filesystem, on `Other files` click the `+` button to add a new directory.
-
-3. Add the directory you need. It might look something like this:
-```
-~/Downloads/Modding
-```
-</details>
-
 # Finish
 You can now follow the Waters of Life manual install guide here: (coming soon!)
