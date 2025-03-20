@@ -111,6 +111,7 @@ Or if you use Flatpak:
 ```
 ~/.var/app/net.lutris.Lutris/data/lutris/runners/wine
 ```
+You'll also need the GStreamer codec suite for audio to work properly.
 
 # Finish
 You can now follow the Waters of Life manual install guide here: (coming soon!)
