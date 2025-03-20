@@ -1,4 +1,6 @@
 # Requirements
+- [Fallout 3 + MO2 Lutris install script](https://github.com/zpok3/lutris-install-scripts/blob/main/fallout-3-game-of-the-year-ed-mo2-gog.yaml)
+  - Click `Download raw file` at the top right to download.
 - [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)
   - We use this instead of Wine because it handles most dependency issues.
   - Use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
@@ -18,7 +20,7 @@
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
-2. Select **Install from a local install script**, on the next page select the script `fallout-3-game-of-the-year-ed-mo2-gog.yaml`, then click `Install > Install`
+2. Select `Install from a local install script`, on the next page select the downloaded script, then click `Install > Install`.
 
 3. If you want you can change installation directory. Afterwards click `Continue`.
 
