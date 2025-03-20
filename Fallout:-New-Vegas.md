@@ -1,5 +1,8 @@
 # Requirements
+- [Fallout: New Vegas + MO2 Lutris install script](https://github.com/zpok3/lutris-install-scripts/blob/main/fallout-new-vegas-ultimate-ed-mo2-gog.yaml)
+  - Click `Download raw file` at the top right to download.
 - [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom)
+  - We use this instead of Wine because it handles most dependency issues.
   - You can use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus) Flatpak to install it.
 
 - [An English copy of Fallout: New Vegas from GOG](https://www.gog.com/en/game/fallout_new_vegas_ultimate_edition)
@@ -10,12 +13,12 @@
 
 - [xNVSE](https://www.nexusmods.com/newvegas/mods/67883)
 
-- [FNV 4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552?tab=files&file_id=1000079136) (direct link to Linux version of the patcher)
+- [FNV 4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552?tab=files&file_id=1000079136) (Direct link to Linux version of the patcher)
 
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
-2. Select **Install from a local install script**, on the next page select the script `fallout-new-vegas-ultimate-ed-mo2-gog.yaml`, then click `Install > Install`
+2. Select `Install from a local install script`, on the next page select the downloaded script, then click `Install > Install`.
 
 3. If you want you can change installation directory. Afterwards click `Continue`.
 
@@ -30,34 +33,34 @@
 mkdir ~/Downloads/Modding/FNV\ Mods
 ```
 
-2. In Lutris, double click on Fallout: New Vegas Ultimate Edition to start MO2.
+2. In Lutris, double click on `Fallout: New Vegas Ultimate Edition` to start MO2.
 
-3. Select **Create a portable instance**, click **Next**.
+3. Select `Create a portable instance`, click `Next`.
 
-4. Select **New Vegas**, click **Next**.
+4. Select `New Vegas`, click `Next`.
 
-5. Select **GOG**, click **Next**.
+5. Select `GOG`, click `Next`.
 
-6. When asked about profile settings, **enable all options** and click **Next**.
+6. When asked about profile settings, **enable all options** and click `Next`.
 
-7. Check the **Show advanced options** box and set the downloads path to the folder we created earlier (should be `Z:\home\YOURUSERNAME\Downloads\Modding\FNV Mods`).
+7. Check the `Show advanced options` box and set the downloads path to the folder we created earlier (should be `Z:\home\YOURUSERNAME\Downloads\Modding\FNV Mods`).
 
 > [!note]
 > We do this because I can't be bothered to walk you through setting up NXM links. Use the manual download button, save files to `~/Downloads/Modding/FNV Mods` and right click > Query Info before installing mods to get the same version info you would get from using the mod manager download button.
 
 ![screenshot showing the mo2 downloads pane context menu](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/query-info-example.webp)
 
-8. Click **Connect to Nexus**.
+8. Click `Connect to Nexus`.
 
-9. On the last page, select **Finish**.
+9. On the last page, select `Finish`.
 
-10. If you see a pop-up called **Show tutorial?**, select **No**.
+10. If you see a pop-up called `Show tutorial?`, select `No`.
 
-11. If you see a pop-up called **Register?**, select **Yes**.
+11. If you see a pop-up called `Register?`, select `Yes`.
 
-12. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag.**
+12. If you see a pop-up called `INI file is read-only`, select `Remember my choice` from the drop-down at the bottom then click `Clear the read-only flag`.
 
-13. If you see a pop-up called **FalloutNV_lang.esp was found**, select **Yes**.
+13. If you see a pop-up called `FalloutNV_lang.esp was found`, select `Yes`.
 
 ## BSA Decompressor and Ultimate Edition ESM Fixes
 1. Download [FNV BSA Decompressor](https://www.nexusmods.com/newvegas/mods/65854) and [Ultimate Edition ESM Fixes](https://www.nexusmods.com/newvegas/mods/77170) and extract them to `~/Downloads/Modding`.
@@ -66,12 +69,12 @@ mkdir ~/Downloads/Modding/FNV\ Mods
 
 ![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.webp)
 
-3. For Ultimate Edition ESM Fixes, right click on the game in Lutris, click `Browse files`, open the terminal (press Alt+Shift+F4) in the prefix folder and run this command to create the folder we will output the patched ESMs to:
+3. For Ultimate Edition ESM Fixes, right click on the game in Lutris, click `Browse files`, open the terminal in the prefix folder (press Alt+Shift+F4) and run this command to create the folder we will output the patched ESMs to:
 ```
 mkdir drive_c/Modding/Viva\ New\ Vegas/mods/Fixed\ ESMs
 ```
 
-4. Set the **ESM Fixes** path to:
+4. Set the `ESM Fixes` path to:
 ```
 C:\Modding\Viva New Vegas\mods\Fixed ESMs
 ```
@@ -91,7 +94,17 @@ Then set Wine version to GE-Proton (Latest):
 
 ![image showing default wine version in lutris set to ge-proton (latest)](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/ge-proton.webp)
 
-Alternatively, you can just set the game to use GE-Proton if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game > Configure > Runner options.
+Alternatively, you can set the game to use GE-Proton if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game > Configure > Runner options.
+
+If you really want to use Wine for some reason, use Winetricks to add `lavfilters` to the prefix and use Soda or Caffe from [here](https://github.com/bottlesdevs/wine/releases). Extract the contents of the downloaded archive to:
+```
+~/.local/share/lutris/runners/wine
+```
+Or if you use Flatpak:
+```
+~/.var/app/net.lutris.Lutris/data/lutris/runners/wine
+```
+You'll also need the GStreamer codec suite for audio to work properly.
 
 # Finish
 You can now start following Viva New Vegas from [here](https://vivanewvegas.moddinglinked.com/utilities.html#MO2Downloads).
