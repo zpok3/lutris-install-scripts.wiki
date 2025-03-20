@@ -104,7 +104,7 @@ Alternatively, you can just set the game to use GE-Proton if you want to be able
 
 Enter this command into the terminal (adjust the filesystem path as needed):
 ```bash
-flatpak override --user --filesystem="~/Downloads/Modding/FO3 Mods" net.lutris.Lutris
+flatpak override --user --filesystem="~/Downloads/Modding" net.lutris.Lutris
 ```
 </details>
 
@@ -119,7 +119,7 @@ If your distro uses KDE Plasma and has the `flatpak-kcm` package installed, thes
 
 3. Add the directory you need, set it to `read/write`. It might look something like this:
 ```
-~/Downloads/Modding/FO3 Mods
+~/Downloads/Modding
 ```
 
 4. Click Apply.
@@ -136,7 +136,7 @@ If you don't use KDE Plasma/don't see any option to change Flatpak permissions i
 
 3. Add the directory you need. It might look something like this:
 ```
-~/Downloads/Modding/FO3 Mods
+~/Downloads/Modding
 ```
 </details>
 
