@@ -12,9 +12,6 @@
 
 - [Fallout Anniversary Patcher](https://www.nexusmods.com/fallout3/mods/24913)
 
-> [!tip]
-If you use Flatpak Lutris, you should save the downloaded archives to `~/Downloads/Modding` and follow [these](#Flatpak-Permissions) steps to give Lutris read/write access to the folder.
-
 # Installation
 1. Click the Add Game (+) button at the top left of Lutris.
 
@@ -36,8 +33,6 @@ If you use Flatpak Lutris, you should save the downloaded archives to `~/Downloa
 ```bash
 mkdir ~/Downloads/Modding/FO3\ Mods
 ```
-> [!important]
-If you haven't already done so, you will need to follow [these](#Flatpak-permissions) steps to give Lutris read/write permissions for the folder `~/Downloads/Modding` if you use Flatpak.
 
 2. In Lutris, double click on Fallout 3: Game of the Year Edition to start MO2.
 
