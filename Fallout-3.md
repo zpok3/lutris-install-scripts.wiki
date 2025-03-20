@@ -37,7 +37,7 @@ If you use Flatpak Lutris, you should save the downloaded archives to `~/Downloa
 mkdir ~/Downloads/Modding/FO3\ Mods
 ```
 > [!important]
-If you use the Lutris Flatpak you will need to follow [these](#Flatpak-permissions) steps to give Lutris read/write permissions for the folder we just created.
+If you haven't already done so, you will need to follow [these](#Flatpak-permissions) steps to give Lutris read/write permissions for the folder `~/Downloads/Modding` if you use Flatpak.
 
 2. In Lutris, double click on Fallout 3: Game of the Year Edition to start MO2.
 
