@@ -65,7 +65,7 @@ If you haven't already done so, you will need to follow [these](#Flatpak-permiss
 13. If you see a pop-up called **FalloutNV_lang.esp was found**, select **Yes**.
 
 ## BSA Decompressor and Ultimate Edition ESM Fixes
-1. Download [FNV BSA Decompressor](https://www.nexusmods.com/newvegas/mods/65854) and [Ultimate Edition ESM Fixes](https://www.nexusmods.com/newvegas/mods/77170) and extract them somewhere.
+1. Download [FNV BSA Decompressor](https://www.nexusmods.com/newvegas/mods/65854) and [Ultimate Edition ESM Fixes](https://www.nexusmods.com/newvegas/mods/77170) and extract them to `~/Downloads/Modding`.
 
 2. Use this option in Lutris to run them:
 
