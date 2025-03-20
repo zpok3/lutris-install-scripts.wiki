@@ -67,7 +67,7 @@ If you haven't already done so, you will need to follow [these](#Flatpak-permiss
 12. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag.**
 
 ## BSA Decompressor and Unofficial Fallout 3 ESM Patcher
-1. Download [FO3 BSA Decompressor](https://www.nexusmods.com/fallout3/mods/25720) and [Unofficial Fallout 3 ESM Patcher](https://www.nexusmods.com/fallout3/mods/25717) and extract them somewhere.
+1. Download [FO3 BSA Decompressor](https://www.nexusmods.com/fallout3/mods/25720) and [Unofficial Fallout 3 ESM Patcher](https://www.nexusmods.com/fallout3/mods/25717) and extract them to `~/Downloads/Modding`.
 
 2. Use this option in Lutris to run them:
 
