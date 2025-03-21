@@ -110,7 +110,7 @@ Then set Wine version to `GE-Proton (Latest)`:
 
 Alternatively, you can set the game to use `GE-Proton (Latest)` if you want to be able to create 32-bit Wine prefixes as Proton doesn't support 32-bit prefixes. Right click the game, `Configure > Runner options`.
 
-If you really want to use Wine for some reason, use Winetricks to add `lavfilters` to the prefix and use Soda or Caffe from [here](https://github.com/bottlesdevs/wine/releases). Extract the contents of the downloaded archive to:
+If you really want to use Wine for some reason, use Soda or Caffe from [here](https://github.com/bottlesdevs/wine/releases). Extract the contents of the downloaded archive to:
 ```
 ~/.local/share/lutris/runners/wine
 ```
