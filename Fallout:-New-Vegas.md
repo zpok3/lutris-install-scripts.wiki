@@ -35,6 +35,8 @@ mkdir ~/Downloads/Modding/FNV\ Mods
 
 2. In Lutris, double click on `Fallout: New Vegas Ultimate Edition` to start MO2.
 
+> [!important]
+It's important to use GE-Proton as MO2 will crash running under Wine-GE-8-26 (unless there is already a portable instance available, then MO2 will start up just fine with Wine-GE).
 3. Select `Create a portable instance`, click `Next`.
 
 4. Select `New Vegas`, click `Next`.
@@ -84,6 +86,12 @@ C:\Modding\Viva New Vegas\mods\Fixed ESMs
 ![blank window seen after completion of bsa decompression/esm patching](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/blank-page.webp)
 
 6. Start MO2 and enable the mod `Fixed ESMs` by ticking its checkbox.
+
+# Performance Guide
+Most of the information in the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is for Windows. You should still follow it, at least for the NVTF configuration, Fog Culling, updated zlib, and FPS limit calculator. Running the game with [MangoHUD](https://github.com/flightlessmango/MangoHud) enabled and the environment variable `MANGOHUD_CONFIG=fps_limit=120,fps_limit_method=early` and is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
+> Choose `late` (default) for the lowest latency or `early` for the smoothest frametimes
+
+Other options are using the environment variable `DXVK_FRAME_RATE` or [Gamescope](https://github.com/ValveSoftware/gamescope.)
 
 # Lutris Configuration
 You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
