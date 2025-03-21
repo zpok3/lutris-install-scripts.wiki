@@ -42,7 +42,7 @@ mkdir ~/Downloads/Modding/FO3\ Mods
 2. In Lutris, double click on `Fallout 3: Game of the Year Edition` to start MO2.
 
 > [!important]
-It's important to use GE-Proton as MO2 will crash running under Wine-GE-8-26 (unless there is already a portable instance available, then MO2 will start up just fine with Wine-GE).
+It's important to use GE-Proton as Mod Organizer 2.5 will crash running under Wine-GE-8-26 (unless there is already a portable instance available, then MO2 will start up just fine with Wine-GE).
 
 3. Select `Create a portable instance`, click `Next`.
 
