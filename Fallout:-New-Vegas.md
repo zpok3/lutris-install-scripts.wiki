@@ -91,7 +91,8 @@ C:\Modding\Viva New Vegas\mods\Fixed ESMs
 Most of the information in the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is for Windows. You should still follow it, at least for the NVTF configuration, Fog Culling, updated zlib, and FPS limit calculator. Running the game with [MangoHUD](https://github.com/flightlessmango/MangoHud) enabled and the environment variable `MANGOHUD_CONFIG=fps_limit=120,fps_limit_method=early` and is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
 > Choose `late` (default) for the lowest latency or `early` for the smoothest frametimes
 
-Other options are using the environment variable `DXVK_FRAME_RATE` or [Gamescope](https://github.com/ValveSoftware/gamescope.)
+Other options are using the environment variable `DXVK_FRAME_RATE` or [Gamescope](https://github.com/ValveSoftware/gamescope).
+Additionally if you use RADV, the environment variable `RADV_DEBUG=noatocdithering` may be something you want to set if you want to disable dithering on transparency multisampling.
 
 # Lutris Configuration
 You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
