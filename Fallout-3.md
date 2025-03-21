@@ -41,6 +41,9 @@ mkdir ~/Downloads/Modding/FO3\ Mods
 
 2. In Lutris, double click on `Fallout 3: Game of the Year Edition` to start MO2.
 
+> [!important]
+It's important to use GE-Proton as MO2 will crash running under Wine-GE-8-26 (unless there is already a portable instance available, then MO2 will start up just fine with Wine-GE).
+
 3. Select `Create a portable instance`, click `Next`.
 
 4. Select `Fallout 3`, click `Next`.
@@ -90,8 +93,11 @@ C:\Modding\Waters of Life\mods\Fixed ESMs
 6. Start MO2 and enable the mod `Fixed ESMs` by ticking its checkbox.
 
 # Performance Guide
-Most of the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is information for Windows. However, the part about capping your FPS is relevant due to physics issues. I'm pretty sure [MangoHUD](https://github.com/flightlessmango/MangoHud) with the setting `fps_limit_method=early` is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
+Most of the information in the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is for Windows. However, the part about capping your FPS is relevant due to physics issues. [MangoHUD](https://github.com/flightlessmango/MangoHud) with the environment variable `MANGOHUD_CONFIG=fps_limit=120,fps_limit_method=early` is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
 > Choose `late` (default) for the lowest latency or `early` for the smoothest frametimes
+
+Other options are using the environment variable `DXVK_FRAME_RATE` or [Gamescope](https://github.com/ValveSoftware/gamescope.)
+
 # Lutris Configuration
 You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
 
