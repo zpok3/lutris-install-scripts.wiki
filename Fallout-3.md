@@ -93,10 +93,11 @@ C:\Modding\Waters of Life\mods\Fixed ESMs
 6. Start MO2 and enable the mod `Fixed ESMs` by ticking its checkbox.
 
 # Performance Guide
-Most of the information in the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is for Windows. However, the part about capping your FPS is relevant due to physics issues. [MangoHUD](https://github.com/flightlessmango/MangoHud) with the environment variable `MANGOHUD_CONFIG=fps_limit=120,fps_limit_method=early` is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
+Most of the information in the [Performance Guide](https://performance.moddinglinked.com/falloutnv.html) is for Windows. You should still follow it, at least for the FPS limit calculator. Running the game with [MangoHUD](https://github.com/flightlessmango/MangoHud) enabled and the environment variable `MANGOHUD_CONFIG=fps_limit=120,fps_limit_method=early` and is about as close as you can get to RTSS Front Edge Sync, according to the description [here](https://github.com/flightlessmango/MangoHud?tab=readme-ov-file#environment-variables):
 > Choose `late` (default) for the lowest latency or `early` for the smoothest frametimes
 
-Other options are using the environment variable `DXVK_FRAME_RATE` or [Gamescope](https://github.com/ValveSoftware/gamescope.)
+Other options are using the environment variable `DXVK_FRAME_RATE` or [Gamescope](https://github.com/ValveSoftware/gamescope).
+Additionally if you use RADV, the environment variable `RADV_DEBUG=noatocdithering` may be something you want to set if you want to disable dithering on transparency multisampling.
 
 # Lutris Configuration
 You may want to set GE-Proton (Latest) as the default Wine version. To do this, open Wine options here:
