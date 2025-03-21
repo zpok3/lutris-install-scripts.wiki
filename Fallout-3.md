@@ -22,7 +22,7 @@
 
 2. Select `Install from a local install script`, on the next page select the downloaded script, then click `Install > Install`.
 
-3. If you want you can change installation directory. Afterwards click `Continue`.
+3. If you want you can change the installation directory. Afterwards click `Continue`.
 
 4. Now you must select the MO2 ModdingLinked Edition, FOSE, Anniversary Patcher, and Ogg Vorbis Library archives. Once you're done with that, click `Install` to begin.
 
