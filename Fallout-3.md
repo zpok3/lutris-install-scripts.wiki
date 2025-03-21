@@ -76,7 +76,7 @@ It's important to use GE-Proton as Mod Organizer 2.5 will crash running under Wi
 
 ![screenshot of lutris' run exe inside wine prefix option](https://raw.githubusercontent.com/zpok3/lutris-install-scripts/refs/heads/main/imgs/run-exe-inside-prefix.webp)
 
-3. For the Unofficial Fallout 3 ESM Patcher, right click on the game in Lutris, click `Browse files`, open the terminal in the prefix folder (press Alt+Shift+F4) and run this command to create the folder we will output the patched ESMs to:
+3. For the Unofficial Fallout 3 ESM Patcher, right click on the game in Lutris, click `Browse files`, open the terminal in the prefix folder (press Alt+Shift+F4 or right click + Open in Terminal if you use GNOME) and run this command to create the folder we will output the patched ESMs to:
 ```
 mkdir drive_c/Modding/Waters\ of\ Life/mods/Fixed\ ESMs
 ```
