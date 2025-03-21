@@ -36,7 +36,7 @@ mkdir ~/Downloads/Modding/FNV\ Mods
 2. In Lutris, double click on `Fallout: New Vegas Ultimate Edition` to start MO2.
 
 > [!important]
-It's important to use GE-Proton as MO2 will crash running under Wine-GE-8-26 (unless there is already a portable instance available, then MO2 will start up just fine with Wine-GE).
+It's important to use GE-Proton as Mod Organizer 2.5 will crash running under Wine-GE-8-26 (unless there is already a portable instance available, then MO2 will start up just fine with Wine-GE).
 3. Select `Create a portable instance`, click `Next`.
 
 4. Select `New Vegas`, click `Next`.
